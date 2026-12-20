@@ -316,5 +316,7 @@ Subset with Harbor's `-i/--include-task-name` and `-x/--exclude-task-name`
 
 ## License
 
-MLS-Bench tasks: see the upstream MLS-Bench repository for license. Harbor:
-see the upstream Harbor repository.
+MLS-Bench is released under the Apache License 2.0 (see [`LICENSE`](../LICENSE)).
+Third-party code included in this repository, such as the package sources
+staged in the task bundles, stays under its own upstream license. Harbor: see
+the upstream Harbor repository.
